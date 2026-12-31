@@ -1,5 +1,15 @@
 # Changelog
 
+## [0.0.7](https://github.com/bodgit/detectors/compare/aws/eks/v0.0.6...aws/eks/v0.0.7) (2026-12-31)
+
+
+### Bug Fixes
+
+* **deps:** update aws-sdk-go-v2 monorepo ([#50](https://github.com/bodgit/detectors/issues/50)) ([c57a98a](https://github.com/bodgit/detectors/commit/c57a98acbcc1063ae37b5a0f6d8772d90b4d47ab))
+* **deps:** update module github.com/aws/smithy-go to v1.34.0 ([#51](https://github.com/bodgit/detectors/issues/51)) ([7e40c56](https://github.com/bodgit/detectors/commit/7e40c56c168baf43486abb85b05cbf68ca1815d5))
+* **deps:** update module k8s.io/client-go to v0.38.0 ([#52](https://github.com/bodgit/detectors/issues/52)) ([981c646](https://github.com/bodgit/detectors/commit/981c646a9434a073ce37b9f1fd3a746d398044a4))
+* **deps:** update opentelemetry-go monorepo to v1.48.0 ([#55](https://github.com/bodgit/detectors/issues/55)) ([2dfec07](https://github.com/bodgit/detectors/commit/2dfec07dfb7a49e2d475fbda48e38a7ddc05dc94))
+
 ## [0.0.6](https://github.com/bodgit/detectors/compare/aws/eks/v0.0.5...aws/eks/v0.0.6) (2026-10-06)
 
 
