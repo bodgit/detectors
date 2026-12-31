@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.0.9](https://github.com/bodgit/detectors/compare/aws/eks/v0.0.8...aws/eks/v0.0.9) (2026-12-31)
+
+
+### Bug Fixes
+
+* **deps:** update dependency go.opentelemetry.io/otel/semconv to v1.45.0 ([#53](https://github.com/bodgit/detectors/issues/53)) ([8112b2a](https://github.com/bodgit/detectors/commit/8112b2aa6521b06b3bdd9ffc23627a865ba08c38))
+
 ## [0.0.8](https://github.com/bodgit/detectors/compare/aws/eks/v0.0.7...aws/eks/v0.0.8) (2026-12-31)
 
 
