@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.0.7](https://github.com/bodgit/detectors/compare/container/v0.0.6...container/v0.0.7) (2026-12-31)
+
+
+### Bug Fixes
+
+* **deps:** update opentelemetry-go monorepo to v1.48.0 ([#55](https://github.com/bodgit/detectors/issues/55)) ([2dfec07](https://github.com/bodgit/detectors/commit/2dfec07dfb7a49e2d475fbda48e38a7ddc05dc94))
+
 ## [0.0.6](https://github.com/bodgit/detectors/compare/container/v0.0.5...container/v0.0.6) (2026-10-06)
 
 
